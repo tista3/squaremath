@@ -135,7 +135,7 @@ export const CLASSIC: TemplateSpec[] = [
   },
   {
     slug: 'fish',
-    category: 'animals',
+    category: 'sea',
     name: 'Stripy fish',
     colors: { '.': 'Sky blue', O: 'Orange', W: 'White', F: 'Yellow', K: 'Black' },
     art: [
@@ -199,7 +199,7 @@ export const CLASSIC: TemplateSpec[] = [
   },
   {
     slug: 'rocket',
-    category: 'vehicles',
+    category: 'space',
     name: 'Rocket',
     colors: { '.': 'White', R: 'Red', S: 'Light gray', B: 'Sky blue', O: 'Orange', Y: 'Yellow' },
     art: [

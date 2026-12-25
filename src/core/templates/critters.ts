@@ -4,7 +4,7 @@ import { ADD, ADD_SUB, ALL4, MUL, MUL_DIV, type TemplateSpec } from './build';
 export const CRITTERS: TemplateSpec[] = [
   {
     slug: 'crab',
-    category: 'animals',
+    category: 'sea',
     name: 'Crab',
     colors: { '.': 'White', R: 'Red', D: 'Dark red', K: 'Black', P: 'Pink' },
     art: [
@@ -28,7 +28,7 @@ export const CRITTERS: TemplateSpec[] = [
   },
   {
     slug: 'jellyfish',
-    category: 'animals',
+    category: 'sea',
     name: 'Jellyfish',
     colors: { '.': 'White', V: 'Violet', L: 'Lavender', P: 'Pink', K: 'Black' },
     art: [
@@ -55,7 +55,7 @@ export const CRITTERS: TemplateSpec[] = [
   },
   {
     slug: 'seahorse',
-    category: 'animals',
+    category: 'sea',
     name: 'Seahorse',
     colors: { '.': 'White', O: 'Orange', Y: 'Yellow', G: 'Gold', K: 'Black' },
     art: [
@@ -86,7 +86,7 @@ export const CRITTERS: TemplateSpec[] = [
   },
   {
     slug: 'friendly-shark',
-    category: 'animals',
+    category: 'sea',
     name: 'Friendly shark',
     colors: { '.': 'White', G: 'Gray', L: 'Light gray', D: 'Dark gray', K: 'Black' },
     art: [
@@ -108,7 +108,7 @@ export const CRITTERS: TemplateSpec[] = [
   },
   {
     slug: 'tropical-fish',
-    category: 'animals',
+    category: 'sea',
     name: 'Tropical fish',
     colors: { '.': 'White', N: 'Navy', Y: 'Yellow', B: 'Blue', O: 'Orange', K: 'Black' },
     art: [

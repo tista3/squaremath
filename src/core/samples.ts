@@ -9,10 +9,21 @@ import { WORLD } from './templates/world';
 import { CRITTERS } from './templates/critters';
 import { EVERYDAY } from './templates/everyday';
 import { SEASONS } from './templates/seasons';
+import { SPACE } from './templates/space';
+import { OCEAN } from './templates/ocean';
+import { SPORTS } from './templates/sports';
+import { PEOPLE } from './templates/people';
+import { WILDLIFE } from './templates/wildlife';
+import { KITCHEN } from './templates/kitchen';
+import { GADGETS } from './templates/gadgets';
+import { OUTDOORS } from './templates/outdoors';
+import { WONDERS } from './templates/wonders';
 
 export { TEMPLATE_CATEGORIES, type TemplateCategory } from './templates/build';
 
-const SPECS: TemplateSpec[] = [...CLASSIC, ...FANTASY, ...ANIMALS, ...FOOD, ...WORLD, ...CRITTERS, ...EVERYDAY, ...SEASONS];
+const SPECS: TemplateSpec[] = [...CLASSIC, ...FANTASY, ...ANIMALS, ...FOOD, ...WORLD, ...CRITTERS, ...EVERYDAY, ...SEASONS,
+  ...SPACE, ...OCEAN, ...SPORTS, ...PEOPLE, ...WILDLIFE, ...KITCHEN, ...GADGETS, ...OUTDOORS, ...WONDERS,
+];
 
 /** All built-in templates, fixed ids "tpl-<slug>". */
 export const TEMPLATES: Design[] = SPECS.map(buildTemplate);

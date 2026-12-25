@@ -28,7 +28,7 @@ export const TEMPLATE_COLORS = {
 } as const;
 export type TemplateColorName = keyof typeof TEMPLATE_COLORS;
 
-export const TEMPLATE_CATEGORIES = ['animals', 'fantasy', 'food', 'nature', 'vehicles', 'things', 'holidays', 'shapes'] as const;
+export const TEMPLATE_CATEGORIES = ['animals', 'sea', 'fantasy', 'space', 'people', 'food', 'nature', 'vehicles', 'sports', 'things', 'holidays', 'shapes'] as const;
 export type TemplateCategory = (typeof TEMPLATE_CATEGORIES)[number];
 
 export interface TemplateSpec {

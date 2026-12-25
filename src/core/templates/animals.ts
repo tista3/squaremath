@@ -249,7 +249,7 @@ export const ANIMALS: TemplateSpec[] = [
   },
   {
     slug: 'whale',
-    category: 'animals',
+    category: 'sea',
     name: 'Blue whale',
     colors: { '.': 'White', B: 'Blue', L: 'Light blue', S: 'Sky blue', K: 'Black', P: 'Pink' },
     art: [
@@ -349,7 +349,7 @@ export const ANIMALS: TemplateSpec[] = [
   },
   {
     slug: 'octopus',
-    category: 'animals',
+    category: 'sea',
     name: 'Octopus',
     colors: { '.': 'White', P: 'Purple', L: 'Lavender', K: 'Black', N: 'Pink' },
     art: [

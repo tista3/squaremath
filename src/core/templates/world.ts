@@ -130,7 +130,7 @@ export const WORLD: TemplateSpec[] = [
   },
   {
     slug: 'ringed-planet',
-    category: 'nature',
+    category: 'space',
     name: 'Ringed planet',
     colors: { '.': 'Navy', Y: 'Yellow', O: 'Orange', P: 'Peach', L: 'Lavender' },
     art: [
@@ -156,7 +156,7 @@ export const WORLD: TemplateSpec[] = [
   },
   {
     slug: 'night-moon',
-    category: 'nature',
+    category: 'space',
     name: 'Moon and stars',
     colors: { '.': 'Navy', Y: 'Yellow', L: 'Light yellow', W: 'White' },
     art: [

@@ -6,7 +6,7 @@ export const EVERYDAY: TemplateSpec[] = [
   // Things
   {
     slug: 'soccer-ball',
-    category: 'things',
+    category: 'sports',
     name: 'Soccer ball',
     colors: { '.': 'White', K: 'Black', S: 'Light gray', D: 'Gray', G: 'Green' },
     art: [
